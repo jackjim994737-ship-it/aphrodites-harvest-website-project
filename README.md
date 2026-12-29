@@ -181,3 +181,4 @@ This repository is intended for professional portfolio and educational purposes.
 
 ## Project Documentation
 
+[https://github.com/jackjim994737-ship-it/aphrodites-harvest-website-project/blob/main/Support%20(1).pdf](url)
