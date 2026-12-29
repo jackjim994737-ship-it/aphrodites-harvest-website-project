@@ -181,4 +181,7 @@ This repository is intended for professional portfolio and educational purposes.
 
 ## Project Documentation
 
+The following documents provide additional information about
+website administration, technical support and functional testing.
 [https://github.com/jackjim994737-ship-it/aphrodites-harvest-website-project/blob/main/Support%20(1).pdf](url)
+[https://github.com/jackjim994737-ship-it/aphrodites-harvest-website-project/blob/main/test%20(1).docx](url)
