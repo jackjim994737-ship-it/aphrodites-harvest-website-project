@@ -178,3 +178,6 @@ The project also strengthened my understanding of how technology supports busine
 ## Disclaimer
 
 This repository is intended for professional portfolio and educational purposes. The project was completed collaboratively as part of an academic industry-based capstone project. Confidential client information, authentication credentials and sensitive business data are excluded from this public repository.
+
+## Project Documentation
+
